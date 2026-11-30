@@ -1,0 +1,48 @@
+:root {
+  --sl-font: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sl-color-accent-low: #24394e;
+  --sl-color-accent: #91b9ee;
+  --sl-color-accent-high: #c5dafa;
+  --sl-color-white: #f0e9dc;
+  --sl-color-gray-1: #ded8ce;
+  --sl-color-gray-2: #c0bbb2;
+  --sl-color-gray-3: #97938c;
+  --sl-color-gray-4: #5f5d58;
+  --sl-color-gray-5: #34322e;
+  --sl-color-gray-6: #252420;
+  --sl-color-black: #1c1b19;
+  --sl-content-width: 49rem;
+  --sl-line-height: 1.75;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #f1dce0;
+  --sl-color-accent: #812d35;
+  --sl-color-accent-high: #67232b;
+  --sl-color-white: #27251f;
+  --sl-color-gray-1: #38362f;
+  --sl-color-gray-2: #514e47;
+  --sl-color-gray-3: #706b62;
+  --sl-color-gray-4: #928c81;
+  --sl-color-gray-5: #d8d2c7;
+  --sl-color-gray-6: #eae5db;
+  --sl-color-gray-7: #efeadf;
+  --sl-color-black: #f3efe6;
+}
+
+h1, h2, h3, .site-title {
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  font-weight: 650;
+}
+
+h1 { text-wrap: balance; letter-spacing: -0.025em; }
+.site-title { letter-spacing: -0.035em; }
+.sl-markdown-content :is(p, li) { overflow-wrap: anywhere; }
+.sl-markdown-content a { text-underline-offset: 0.2em; }
+.sl-markdown-content :is(h2, h3) { line-height: 1.3; }
+.sl-markdown-content table { font-size: 0.9em; }
+:focus-visible { outline: 3px solid var(--sl-color-text-accent); outline-offset: 4px; }
+
+@media (max-width: 50rem) {
+  h1 { font-size: clamp(2rem, 7vw, 2.75rem); }
+}

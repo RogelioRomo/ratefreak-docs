@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/RogelioRomo/ratefreak",
+  "pages": [
+    { "source": "docs/self-hosting.md", "route": "self-hosting/guide", "title": "Installation and maintenance", "description": "The supported single-host Linux amd64 installation, upgrades, backups and recovery." },
+    { "source": "docs/provider-agreement-evidence.md", "route": "configuration/provider-responsibilities", "title": "Provider responsibilities", "description": "Recorded provider decisions, terms, attribution and retention responsibilities." },
+    { "source": "docs/account-data-operations.md", "route": "operations/account-data", "title": "Account data and recovery", "description": "Account export, deletion, retention and safe restore operations." },
+    { "source": "docs/staff-access-operations.md", "route": "operations/staff-access", "title": "Staff access", "description": "Administrator appointments, staff roles and operator attribution." },
+    { "source": "docs/custom-catalog-operations.md", "route": "operations/catalog-and-artwork", "title": "Catalog and artwork", "description": "Artwork storage, custom catalog operations and upgrade prerequisites." },
+    { "source": "SECURITY.md", "route": "operations/security", "title": "Security policy", "description": "How to report vulnerabilities and handle sensitive information." },
+    { "source": "CONTRIBUTING.md", "route": "development/contributing", "title": "Contributing", "description": "Development requirements, project boundaries and verification commands." },
+    { "source": "README.md", "route": "development/api-and-setup", "title": "API contracts and local setup", "description": "Backend setup, migrations, authentication and implemented API contracts." },
+    { "source": "web/README.md", "route": "development/web", "title": "Web application", "description": "Next.js setup, browser proxy boundaries and frontend behavior." },
+    { "source": "docs/releasing.md", "route": "releases/preparing-a-release", "title": "Preparing a release", "description": "Release versioning, required checks and announcement workflow." },
+    { "source": "docs/STATUS.md", "route": "releases/project-status", "title": "Project status", "description": "The imported project status, with its original dates and qualification scope." },
+    { "source": "docs/releases/0.1.1.md", "route": "releases/0.1.1", "title": "RateFreak 0.1.1", "description": "Stable packaging release notes, upgrades and known limits." },
+    { "source": "docs/releases/0.1.0.md", "route": "releases/0.1.0", "title": "RateFreak 0.1.0", "description": "The first stable self-hosted release and its qualified scope." }
+  ],
+  "architectureDirectory": "docs/adr"
+}

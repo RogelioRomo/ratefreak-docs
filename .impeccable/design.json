@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T01:41:46.902507+00:00",
+  "title": "Design System: RateFreak Docs",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f3efe6",
+        "tonalRamp": [
+          "#27251f",
+          "#38362f",
+          "#514e47",
+          "#706b62",
+          "#928c81",
+          "#d8d2c7",
+          "#eae5db",
+          "#f3efe6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#27251f",
+        "tonalRamp": [
+          "#27251f",
+          "#38362f",
+          "#514e47",
+          "#706b62",
+          "#928c81",
+          "#d8d2c7",
+          "#eae5db",
+          "#f3efe6"
+        ]
+      },
+      "light-body": {
+        "role": "neutral",
+        "displayName": "Light body",
+        "canonical": "#514e47",
+        "tonalRamp": [
+          "#27251f",
+          "#38362f",
+          "#514e47",
+          "#706b62",
+          "#928c81",
+          "#d8d2c7",
+          "#eae5db",
+          "#f3efe6"
+        ]
+      },
+      "light-divider": {
+        "role": "neutral",
+        "displayName": "Light divider",
+        "canonical": "#d8d2c7",
+        "tonalRamp": [
+          "#27251f",
+          "#38362f",
+          "#514e47",
+          "#706b62",
+          "#928c81",
+          "#d8d2c7",
+          "#eae5db",
+          "#f3efe6"
+        ]
+      },
+      "light-nav": {
+        "role": "neutral",
+        "displayName": "Light nav",
+        "canonical": "#efeadf",
+        "tonalRamp": [
+          "#27251f",
+          "#38362f",
+          "#514e47",
+          "#706b62",
+          "#928c81",
+          "#d8d2c7",
+          "#eae5db",
+          "#f3efe6"
+        ]
+      },
+      "oxblood": {
+        "role": "primary",
+        "displayName": "Oxblood",
+        "canonical": "#812d35",
+        "tonalRamp": [
+          "oklch(15% 0.10 18)",
+          "oklch(27% 0.10 18)",
+          "oklch(39% 0.10 18)",
+          "oklch(51% 0.10 18)",
+          "oklch(63% 0.10 18)",
+          "oklch(75% 0.10 18)",
+          "oklch(85% 0.10 18)",
+          "oklch(95% 0.10 18)"
+        ]
+      },
+      "charcoal": {
+        "role": "neutral",
+        "displayName": "Charcoal",
+        "canonical": "#1c1b19",
+        "tonalRamp": [
+          "#1c1b19",
+          "#252420",
+          "#34322e",
+          "#5f5d58",
+          "#97938c",
+          "#c0bbb2",
+          "#ded8ce",
+          "#f0e9dc"
+        ]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "#f0e9dc",
+        "tonalRamp": [
+          "#1c1b19",
+          "#252420",
+          "#34322e",
+          "#5f5d58",
+          "#97938c",
+          "#c0bbb2",
+          "#ded8ce",
+          "#f0e9dc"
+        ]
+      },
+      "dark-body": {
+        "role": "neutral",
+        "displayName": "Dark body",
+        "canonical": "#c0bbb2",
+        "tonalRamp": [
+          "#1c1b19",
+          "#252420",
+          "#34322e",
+          "#5f5d58",
+          "#97938c",
+          "#c0bbb2",
+          "#ded8ce",
+          "#f0e9dc"
+        ]
+      },
+      "dark-divider": {
+        "role": "neutral",
+        "displayName": "Dark divider",
+        "canonical": "#34322e",
+        "tonalRamp": [
+          "#1c1b19",
+          "#252420",
+          "#34322e",
+          "#5f5d58",
+          "#97938c",
+          "#c0bbb2",
+          "#ded8ce",
+          "#f0e9dc"
+        ]
+      },
+      "dark-nav": {
+        "role": "neutral",
+        "displayName": "Dark nav",
+        "canonical": "#252420",
+        "tonalRamp": [
+          "#1c1b19",
+          "#252420",
+          "#34322e",
+          "#5f5d58",
+          "#97938c",
+          "#c0bbb2",
+          "#ded8ce",
+          "#f0e9dc"
+        ]
+      },
+      "blue-link": {
+        "role": "primary",
+        "displayName": "Blue link",
+        "canonical": "#c5dafa",
+        "tonalRamp": [
+          "oklch(15% 0.05 256)",
+          "oklch(27% 0.05 256)",
+          "oklch(39% 0.05 256)",
+          "oklch(51% 0.05 256)",
+          "oklch(63% 0.05 256)",
+          "oklch(75% 0.05 256)",
+          "oklch(85% 0.05 256)",
+          "oklch(95% 0.05 256)"
+        ]
+      },
+      "blue-ink": {
+        "role": "primary",
+        "displayName": "Blue ink",
+        "canonical": "#24394e",
+        "tonalRamp": [
+          "oklch(15% 0.05 256)",
+          "oklch(27% 0.05 256)",
+          "oklch(39% 0.05 256)",
+          "oklch(51% 0.05 256)",
+          "oklch(63% 0.05 256)",
+          "oklch(75% 0.05 256)",
+          "oklch(85% 0.05 256)",
+          "oklch(95% 0.05 256)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "page-title": {
+        "displayName": "Page Title",
+        "purpose": "Document title on wide screens."
+      },
+      "section-heading": {
+        "displayName": "Section Heading",
+        "purpose": "Second-level article heading on wide screens."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Instructions and introductions."
+      },
+      "inline-code": {
+        "displayName": "Inline Code",
+        "purpose": "Commands, paths and revision IDs."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pagination",
+        "value": "var(--sl-shadow-md)",
+        "purpose": "Edge under pagination links in both themes."
+      }
+    ],
+    "motion": [
+      {
+        "name": "chapter disclosure",
+        "value": "transform 0.2s ease-in-out",
+        "purpose": "Rotate the chapter caret when a group is opened."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "chapter sidebar",
+        "value": "50rem"
+      },
+      {
+        "name": "contents rail",
+        "value": "72rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Current chapter in light mode",
+      "kind": "nav",
+      "refersTo": "active-chapter-light",
+      "description": "Selected chapter in the light navigation tree.",
+      "html": "<a class=\"ds-chapter\" aria-current=\"page\" href=\"#overview\">Overview</a>",
+      "css": ".ds-chapter{display:block;font:600 .875rem/1.4 system-ui,sans-serif;border-radius:.25rem;padding:.3em .5rem;text-decoration:none;background:#812d35;color:#f3efe6}.ds-chapter:hover{color:#f3efe6}.ds-chapter:focus-visible{outline:3px solid #812d35;outline-offset:4px}"
+    },
+    {
+      "name": "Current chapter in dark mode",
+      "kind": "nav",
+      "refersTo": "active-chapter-dark",
+      "description": "Selected chapter in the dark navigation tree.",
+      "html": "<a class=\"ds-chapter\" aria-current=\"page\" href=\"#overview\">Overview</a>",
+      "css": ".ds-chapter{display:block;font:600 .875rem/1.4 system-ui,sans-serif;border-radius:.25rem;padding:.3em .5rem;text-decoration:none;background:#c5dafa;color:#24394e}.ds-chapter:hover{color:#24394e}.ds-chapter:focus-visible{outline:3px solid #c5dafa;outline-offset:4px}"
+    },
+    {
+      "name": "Guide link",
+      "kind": "nav",
+      "refersTo": "content-link",
+      "description": "An inline link to an instruction or reference.",
+      "html": "<a class=\"ds-link\" href=\"#install\">Install RateFreak</a>",
+      "css": ".ds-link{font-family:var(--sl-font, system-ui, sans-serif);color:var(--sl-color-text-accent,#812d35);text-decoration:underline;text-underline-offset:.2em}.ds-link:hover{color:var(--sl-color-white,#27251f)}.ds-link:focus-visible{outline:3px solid var(--sl-color-text-accent,#812d35);outline-offset:4px}"
+    },
+    {
+      "name": "Source snapshot",
+      "kind": "custom",
+      "refersTo": "source-note",
+      "description": "Attribution and context at the top of an imported guide.",
+      "html": "<blockquote class=\"ds-source\">Source snapshot: <a class=\"ds-link\" href=\"#source\">docs/self-hosting.md</a> · <code>36cf05a46798</code></blockquote>",
+      "css": ".ds-source{font-family:var(--sl-font, system-ui, sans-serif);margin:0;border-inline-start:1px solid var(--sl-color-gray-5,#d8d2c7);padding-inline-start:1rem;line-height:1.75;color:var(--sl-color-text,#514e47)}.ds-source code{background:var(--sl-color-bg-inline-code,#eae5db);padding:.125rem .375rem;font-size:.8125rem}.ds-link{font-family:var(--sl-font, system-ui, sans-serif);color:var(--sl-color-text-accent,#812d35);text-decoration:underline;text-underline-offset:.2em}.ds-link:hover{color:var(--sl-color-white,#27251f)}.ds-link:focus-visible{outline:3px solid var(--sl-color-text-accent,#812d35);outline-offset:4px}"
+    },
+    {
+      "name": "Search trigger",
+      "kind": "button",
+      "refersTo": "search-trigger",
+      "description": "The labelled desktop trigger for search.",
+      "html": "<button class=\"ds-search\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"7.5\"/><path d=\"m16 16 5 5\"/></svg>Search <kbd>Ctrl K</kbd></button>",
+      "css": ".ds-search{font-family:var(--sl-font, system-ui, sans-serif);display:flex;align-items:center;gap:.5rem;width:100%;max-width:22rem;height:2.5rem;padding:0 .5rem 0 .75rem;background:var(--sl-color-black,#f3efe6);color:var(--sl-color-gray-2,#514e47);font-size:.875rem;border:1px solid var(--sl-color-gray-5,#d8d2c7);border-radius:.5rem;cursor:pointer}.ds-search kbd{font:inherit;font-size:.75rem;background:var(--sl-color-gray-6,#eae5db);margin-inline-start:auto;padding:0 .375rem;border-radius:.25rem}.ds-search:hover{border-color:var(--sl-color-gray-2,#514e47);color:var(--sl-color-white,#27251f)}.ds-search:focus-visible{outline:3px solid var(--sl-color-text-accent,#812d35);outline-offset:4px}"
+    },
+    {
+      "name": "Next page",
+      "kind": "card",
+      "refersTo": "next-page",
+      "description": "A sequential link at the end of a guide.",
+      "html": "<a class=\"ds-next\" href=\"#next\" rel=\"next\"><span>Next<br><strong>Choose your path</strong></span> <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M4 12h14m-6-6 6 6-6 6\"/></svg></a>",
+      "css": ".ds-next{font-family:var(--sl-font, system-ui, sans-serif);display:flex;align-items:center;justify-content:flex-end;gap:.5rem;padding:1rem;border:1px solid var(--sl-color-gray-5,#d8d2c7);border-radius:.5rem;color:var(--sl-color-gray-2,#514e47);text-decoration:none;text-align:end;box-shadow:var(--sl-shadow-md,0 3px 2px rgba(0,0,0,.06))}.ds-next:hover{border-color:var(--sl-color-gray-2,#514e47)}.ds-next strong{font-size:1.5rem;font-weight:400;color:var(--sl-color-white,#27251f)}.ds-next:focus-visible{outline:3px solid var(--sl-color-text-accent,#812d35);outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A technical field guide for self-hosters and contributors.",
+    "overview": "A technical field guide for self-hosters and contributors. Serif titles mark changes of subject. Sans-serif instructions, underlined links and a compact chapter tree carry the reader through each task. The same page structure accommodates a three-paragraph introduction and a long operational reference.",
+    "keyCharacteristics": [
+      "Serif titles",
+      "Underlined guide links",
+      "Compact chapter tree"
+    ],
+    "rules": [],
+    "dos": [
+      "Keep the current page identifiable in both themes.",
+      "Keep source provenance visible before the instructions it qualifies."
+    ],
+    "donts": [
+      "Avoid decorative hero imagery on the reading pages.",
+      "Avoid styling prose links like unmarked body text."
+    ]
+  }
+}

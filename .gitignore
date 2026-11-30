@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.env
+.env.*
+!.env.example
+.DS_Store
+.superpowers/
+.impeccable/review/
+__pycache__/
+*.pyc

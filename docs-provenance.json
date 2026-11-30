@@ -1,0 +1,155 @@
+{
+  "repository": "https://github.com/RogelioRomo/ratefreak",
+  "revision": "36cf05a467981485d14736a764ac38379baf695c",
+  "importedOn": "2026-11-30",
+  "pages": [
+    {
+      "source": "docs/self-hosting.md",
+      "route": "self-hosting/guide"
+    },
+    {
+      "source": "docs/provider-agreement-evidence.md",
+      "route": "configuration/provider-responsibilities"
+    },
+    {
+      "source": "docs/account-data-operations.md",
+      "route": "operations/account-data"
+    },
+    {
+      "source": "docs/staff-access-operations.md",
+      "route": "operations/staff-access"
+    },
+    {
+      "source": "docs/custom-catalog-operations.md",
+      "route": "operations/catalog-and-artwork"
+    },
+    {
+      "source": "SECURITY.md",
+      "route": "operations/security"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "route": "development/contributing"
+    },
+    {
+      "source": "README.md",
+      "route": "development/api-and-setup"
+    },
+    {
+      "source": "web/README.md",
+      "route": "development/web"
+    },
+    {
+      "source": "docs/releasing.md",
+      "route": "releases/preparing-a-release"
+    },
+    {
+      "source": "docs/STATUS.md",
+      "route": "releases/project-status"
+    },
+    {
+      "source": "docs/releases/0.1.1.md",
+      "route": "releases/0.1.1"
+    },
+    {
+      "source": "docs/releases/0.1.0.md",
+      "route": "releases/0.1.0"
+    },
+    {
+      "source": "docs/adr/0001-deployment-and-authentication.md",
+      "route": "architecture/0001-deployment-and-authentication"
+    },
+    {
+      "source": "docs/adr/0002-provisional-product-defaults.md",
+      "route": "architecture/0002-provisional-product-defaults"
+    },
+    {
+      "source": "docs/adr/0003-foundation.md",
+      "route": "architecture/0003-foundation"
+    },
+    {
+      "source": "docs/adr/0004-local-accounts.md",
+      "route": "architecture/0004-local-accounts"
+    },
+    {
+      "source": "docs/adr/0005-personal-media.md",
+      "route": "architecture/0005-personal-media"
+    },
+    {
+      "source": "docs/adr/0006-collections.md",
+      "route": "architecture/0006-collections"
+    },
+    {
+      "source": "docs/adr/0007-musicbrainz-albums.md",
+      "route": "architecture/0007-musicbrainz-albums"
+    },
+    {
+      "source": "docs/adr/0008-igdb-games.md",
+      "route": "architecture/0008-igdb-games"
+    },
+    {
+      "source": "docs/adr/0009-review-comments.md",
+      "route": "architecture/0009-review-comments"
+    },
+    {
+      "source": "docs/adr/0010-external-sign-in.md",
+      "route": "architecture/0010-external-sign-in"
+    },
+    {
+      "source": "docs/adr/0011-moderation.md",
+      "route": "architecture/0011-moderation"
+    },
+    {
+      "source": "docs/adr/0012-public-profiles.md",
+      "route": "architecture/0012-public-profiles"
+    },
+    {
+      "source": "docs/adr/0013-browser-proxy-attribution.md",
+      "route": "architecture/0013-browser-proxy-attribution"
+    },
+    {
+      "source": "docs/adr/0014-account-recovery.md",
+      "route": "architecture/0014-account-recovery"
+    },
+    {
+      "source": "docs/adr/0015-installation-setup.md",
+      "route": "architecture/0015-installation-setup"
+    },
+    {
+      "source": "docs/adr/0016-custom-catalog-and-list-collections.md",
+      "route": "architecture/0016-custom-catalog-and-list-collections"
+    },
+    {
+      "source": "docs/adr/0017-account-data-lifecycle.md",
+      "route": "architecture/0017-account-data-lifecycle"
+    },
+    {
+      "source": "docs/adr/0018-profile-text-moderation.md",
+      "route": "architecture/0018-profile-text-moderation"
+    },
+    {
+      "source": "docs/adr/0019-staff-access-and-operator-attribution.md",
+      "route": "architecture/0019-staff-access-and-operator-attribution"
+    },
+    {
+      "source": "docs/adr/0020-self-hosted-open-source-distribution.md",
+      "route": "architecture/0020-self-hosted-open-source-distribution"
+    },
+    {
+      "source": "docs/adr/0021-profile-avatars.md",
+      "route": "architecture/0021-profile-avatars"
+    },
+    {
+      "source": "docs/adr/0022-musicbrainz-songs-and-artwork.md",
+      "route": "architecture/0022-musicbrainz-songs-and-artwork"
+    },
+    {
+      "source": "docs/adr/0023-patched-reference-images.md",
+      "route": "architecture/0023-patched-reference-images"
+    },
+    {
+      "source": "docs/adr/0024-separate-installation-and-dependency-sources.md",
+      "route": "architecture/0024-separate-installation-and-dependency-sources"
+    }
+  ]
+}
