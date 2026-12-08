@@ -2,10 +2,10 @@
 title: "ADR 0018: Profile reporting and reversible text moderation"
 description: "Recorded RateFreak architecture decision: 0018-profile-text-moderation"
 slug: "architecture/0018-profile-text-moderation"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0018-profile-text-moderation.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0018-profile-text-moderation.md"
 ---
 
-> Source snapshot: [docs/adr/0018-profile-text-moderation.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0018-profile-text-moderation.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0018-profile-text-moderation.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0018-profile-text-moderation.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: approved, 2026-11-09.
 
@@ -33,5 +33,5 @@ Suspensions, handle changes, appeals, notifications and version-based repeat
 reporting remain separate scope decisions. Existing browsers refresh through the
 normal query/session behavior; this slice adds no push updates.
 
-See the [approved design](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/specs/profile-moderation.md)
-and [account operations](../../operations/account-data/).
+See the [approved design](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/specs/profile-moderation.md)
+and [account operations](../../reference/account-data/).

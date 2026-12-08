@@ -2,10 +2,10 @@
 title: "ADR 0010: Additional GitHub and Google sign-in"
 description: "Recorded RateFreak architecture decision: 0010-external-sign-in"
 slug: "architecture/0010-external-sign-in"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0010-external-sign-in.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0010-external-sign-in.md"
 ---
 
-> Source snapshot: [docs/adr/0010-external-sign-in.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0010-external-sign-in.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0010-external-sign-in.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0010-external-sign-in.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: accepted, 2026-10-30. User approved direct integration and written design.
 
@@ -15,7 +15,7 @@ hosted authentication service. The original deferral of password recovery was
 superseded by [ADR 0014](../0014-account-recovery/): saved-code recovery is
 implemented and local email verification/recovery mail are intentionally excluded.
 Browser integration and local provider acceptance were completed later; deployed
-acceptance remains open. See [current status](../../releases/project-status/).
+acceptance remains open. See [current status](../../reference/project-status/).
 
 Provider identity is immutable (provider, subject), never email or username. Existing
 users explicitly link while authenticated; matching email never signs into or merges

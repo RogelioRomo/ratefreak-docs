@@ -1,51 +1,67 @@
 {
   "repository": "https://github.com/RogelioRomo/ratefreak",
-  "revision": "36cf05a467981485d14736a764ac38379baf695c",
-  "importedOn": "2026-11-30",
+  "revision": "376ecca935dc09196ed1690d8c405ee5a662048a",
+  "importedOn": "2026-12-08",
   "pages": [
     {
+      "source": "README.md",
+      "route": "reference/project-readme"
+    },
+    {
       "source": "docs/self-hosting.md",
-      "route": "self-hosting/guide"
+      "route": "reference/self-hosting"
     },
     {
       "source": "docs/provider-agreement-evidence.md",
-      "route": "configuration/provider-responsibilities"
+      "route": "reference/provider-responsibilities"
     },
     {
       "source": "docs/account-data-operations.md",
-      "route": "operations/account-data"
+      "route": "reference/account-data"
     },
     {
       "source": "docs/staff-access-operations.md",
-      "route": "operations/staff-access"
+      "route": "reference/staff-access"
     },
     {
       "source": "docs/custom-catalog-operations.md",
-      "route": "operations/catalog-and-artwork"
+      "route": "reference/catalog-and-artwork"
     },
     {
       "source": "SECURITY.md",
-      "route": "operations/security"
+      "route": "reference/security"
     },
     {
       "source": "CONTRIBUTING.md",
-      "route": "development/contributing"
+      "route": "reference/contributing"
     },
     {
-      "source": "README.md",
+      "source": "docs/development.md",
       "route": "development/api-and-setup"
     },
     {
       "source": "web/README.md",
-      "route": "development/web"
+      "route": "reference/web"
+    },
+    {
+      "source": "docs/specs/pwa-foundation.md",
+      "route": "reference/pwa"
     },
     {
       "source": "docs/releasing.md",
-      "route": "releases/preparing-a-release"
+      "route": "reference/releasing"
     },
     {
       "source": "docs/STATUS.md",
-      "route": "releases/project-status"
+      "route": "reference/project-status"
+    },
+    {
+      "source": "docs/releases/0.1.3.md",
+      "route": "releases/0.1.3"
+    },
+    {
+      "source": "docs/releases/0.1.2.md",
+      "route": "releases/0.1.2"
     },
     {
       "source": "docs/releases/0.1.1.md",

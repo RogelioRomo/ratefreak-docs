@@ -24,8 +24,11 @@ to verify search; the development server does not provide its full search index.
 
 ## Content ownership
 
-- `src/content/docs/`: authored entry pages and committed imported guides.
-- `docs-sources.json`: curated source-to-route mappings; all ADRs are also imported.
+- `src/content/docs/`: short, authored task guides.
+- `src/content/docs/reference/`: full upstream snapshots; architecture and release
+  notes are also imported.
+- `docs-sources.json`: curated source-to-route mappings and optional site-owned
+  `siteNote` Markdown appended after imported prose; all ADRs are also imported.
 - `docs-provenance.json`: exact application revision and import date.
 - `scripts/sync-docs.py`: explicit refresh; never runs during build.
 - `src/styles/custom.css`: RateFreak theme tokens and reading typography.
@@ -44,7 +47,9 @@ Same-repository `main` evidence links are pinned to the selected revision. If an
 upstream guide links to a retired file, the import links to the originating source
 line and includes an explicit reference note.
 
-Fix imported guidance in the application repository first. Review source and
+Edit short task guides here; refresh does not overwrite them. Check their commands
+against the application README and current operator reference after each release.
+Fix full imported guidance in the application repository first. Review source and
 provenance changes before committing. Links to unimported evidence are pinned to
 the imported revision. Builds work without a sibling RateFreak checkout.
 

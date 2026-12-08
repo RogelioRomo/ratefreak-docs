@@ -2,10 +2,10 @@
 title: "ADR 0014: Saved-code password recovery"
 description: "Recorded RateFreak architecture decision: 0014-account-recovery"
 slug: "architecture/0014-account-recovery"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0014-account-recovery.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0014-account-recovery.md"
 ---
 
-> Source snapshot: [docs/adr/0014-account-recovery.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0014-account-recovery.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0014-account-recovery.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0014-account-recovery.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: approved direction, 2026-11-06. Supersedes earlier local-account launch
 requirements for RateFreak email verification and email-delivered recovery.
@@ -46,7 +46,7 @@ External-only users recover through their existing providers; recovery codes do
 not create local passwords for them. Provider identities, roles, profiles and owned
 data are unchanged. Google/GitHub browser sign-in/linking was implemented in a
 subsequent slice, with local user acceptance recorded on 2026-11-07; production
-provider acceptance remains separate. See [current status](../../releases/project-status/).
+provider acceptance remains separate. See [current status](../../reference/project-status/).
 
 If password and code are both lost, only an already linked provider can restore
 access. Make this limitation explicit before users dismiss their code. Retention/

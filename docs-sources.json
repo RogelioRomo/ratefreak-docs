@@ -1,19 +1,109 @@
 {
   "repository": "https://github.com/RogelioRomo/ratefreak",
   "pages": [
-    { "source": "docs/self-hosting.md", "route": "self-hosting/guide", "title": "Installation and maintenance", "description": "The supported single-host Linux amd64 installation, upgrades, backups and recovery." },
-    { "source": "docs/provider-agreement-evidence.md", "route": "configuration/provider-responsibilities", "title": "Provider responsibilities", "description": "Recorded provider decisions, terms, attribution and retention responsibilities." },
-    { "source": "docs/account-data-operations.md", "route": "operations/account-data", "title": "Account data and recovery", "description": "Account export, deletion, retention and safe restore operations." },
-    { "source": "docs/staff-access-operations.md", "route": "operations/staff-access", "title": "Staff access", "description": "Administrator appointments, staff roles and operator attribution." },
-    { "source": "docs/custom-catalog-operations.md", "route": "operations/catalog-and-artwork", "title": "Catalog and artwork", "description": "Artwork storage, custom catalog operations and upgrade prerequisites." },
-    { "source": "SECURITY.md", "route": "operations/security", "title": "Security policy", "description": "How to report vulnerabilities and handle sensitive information." },
-    { "source": "CONTRIBUTING.md", "route": "development/contributing", "title": "Contributing", "description": "Development requirements, project boundaries and verification commands." },
-    { "source": "README.md", "route": "development/api-and-setup", "title": "API contracts and local setup", "description": "Backend setup, migrations, authentication and implemented API contracts." },
-    { "source": "web/README.md", "route": "development/web", "title": "Web application", "description": "Next.js setup, browser proxy boundaries and frontend behavior." },
-    { "source": "docs/releasing.md", "route": "releases/preparing-a-release", "title": "Preparing a release", "description": "Release versioning, required checks and announcement workflow." },
-    { "source": "docs/STATUS.md", "route": "releases/project-status", "title": "Project status", "description": "The imported project status, with its original dates and qualification scope." },
-    { "source": "docs/releases/0.1.1.md", "route": "releases/0.1.1", "title": "RateFreak 0.1.1", "description": "Stable packaging release notes, upgrades and known limits." },
-    { "source": "docs/releases/0.1.0.md", "route": "releases/0.1.0", "title": "RateFreak 0.1.0", "description": "The first stable self-hosted release and its qualified scope." }
+    {
+      "source": "README.md",
+      "route": "reference/project-readme",
+      "title": "Installation quick start",
+      "description": "Install the current online release, including a ready-to-copy AI assistant prompt."
+    },
+    {
+      "source": "docs/self-hosting.md",
+      "route": "reference/self-hosting",
+      "title": "Installation and maintenance",
+      "description": "The supported single-host Linux amd64 installation, upgrades, backups and recovery.",
+      "siteNote": "## Downloaded release bundles\n\n> Documentation site note: Historical v0.1.0/v0.1.1 runtime downloads were withdrawn. Use [online release downloads](#online-release-downloads) for current installation."
+    },
+    {
+      "source": "docs/provider-agreement-evidence.md",
+      "route": "reference/provider-responsibilities",
+      "title": "Provider responsibilities",
+      "description": "Recorded provider decisions, terms, attribution and retention responsibilities."
+    },
+    {
+      "source": "docs/account-data-operations.md",
+      "route": "reference/account-data",
+      "title": "Account data and recovery",
+      "description": "Account export, deletion, retention and safe restore operations."
+    },
+    {
+      "source": "docs/staff-access-operations.md",
+      "route": "reference/staff-access",
+      "title": "Staff access",
+      "description": "Administrator appointments, staff roles and operator attribution."
+    },
+    {
+      "source": "docs/custom-catalog-operations.md",
+      "route": "reference/catalog-and-artwork",
+      "title": "Catalog and artwork",
+      "description": "Artwork storage, custom catalog operations and upgrade prerequisites."
+    },
+    {
+      "source": "SECURITY.md",
+      "route": "reference/security",
+      "title": "Security policy",
+      "description": "How to report vulnerabilities and handle sensitive information."
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "route": "reference/contributing",
+      "title": "Contributing",
+      "description": "Development requirements, project boundaries and verification commands."
+    },
+    {
+      "source": "docs/development.md",
+      "route": "development/api-and-setup",
+      "title": "Local development setup",
+      "description": "Local PostgreSQL, API configuration, explicit migrations and first-run setup."
+    },
+    {
+      "source": "web/README.md",
+      "route": "reference/web",
+      "title": "Web application",
+      "description": "Next.js setup, browser proxy boundaries and frontend behavior."
+    },
+    {
+      "source": "docs/specs/pwa-foundation.md",
+      "route": "reference/pwa",
+      "title": "PWA and mobile behavior",
+      "description": "Installation, service-worker updates, navigation, draft recovery and verification limits."
+    },
+    {
+      "source": "docs/releasing.md",
+      "route": "reference/releasing",
+      "title": "Preparing a release",
+      "description": "Release versioning, required checks and announcement workflow."
+    },
+    {
+      "source": "docs/STATUS.md",
+      "route": "reference/project-status",
+      "title": "Project status",
+      "description": "The imported project status, with its original dates and qualification scope."
+    },
+    {
+      "source": "docs/releases/0.1.3.md",
+      "route": "releases/0.1.3",
+      "title": "RateFreak 0.1.3 \u2014 current release",
+      "description": "PWA and mobile improvements, online upgrades and remaining device acceptance."
+    },
+    {
+      "source": "docs/releases/0.1.2.md",
+      "route": "releases/0.1.2",
+      "title": "RateFreak 0.1.2",
+      "description": "Online-only installation, separate source downloads and manual upgrades."
+    },
+    {
+      "source": "docs/releases/0.1.1.md",
+      "route": "releases/0.1.1",
+      "title": "RateFreak 0.1.1",
+      "description": "Stable packaging release notes, upgrades and known limits."
+    },
+    {
+      "source": "docs/releases/0.1.0.md",
+      "route": "releases/0.1.0",
+      "title": "RateFreak 0.1.0",
+      "description": "The first stable self-hosted release and its qualified scope."
+    }
   ],
   "architectureDirectory": "docs/adr"
 }

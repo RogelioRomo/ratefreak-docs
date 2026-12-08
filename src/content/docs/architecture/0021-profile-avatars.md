@@ -2,10 +2,10 @@
 title: "ADR 0021: Account-owned profile avatars"
 description: "Recorded RateFreak architecture decision: 0021-profile-avatars"
 slug: "architecture/0021-profile-avatars"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0021-profile-avatars.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0021-profile-avatars.md"
 ---
 
-> Source snapshot: [docs/adr/0021-profile-avatars.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0021-profile-avatars.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0021-profile-avatars.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0021-profile-avatars.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: accepted, 2026-11-19. Extends ADR 0017 account lifecycle and ADR 0018
 profile moderation. The user selected uploads with a fallback and a separate
@@ -45,6 +45,6 @@ writers/validators allow only the avatar folder and flat catalog content, with
 separate inventory checks and safe legacy archive support. Normal backup/journal
 retention and restore-replay gates continue to apply.
 
-See the [design](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/specs/profile-avatars.md),
-[verification](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/profile-avatars-verification.md) and
-[storage guide](../../self-hosting/guide/#profile-avatar-storage).
+See the [design](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/specs/profile-avatars.md),
+[verification](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/profile-avatars-verification.md) and
+[storage guide](../../reference/self-hosting/#profile-avatar-storage).

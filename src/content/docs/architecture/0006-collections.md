@@ -2,15 +2,15 @@
 title: "ADR 0006: Dynamic collections and schema evolution"
 description: "Recorded RateFreak architecture decision: 0006-collections"
 slug: "architecture/0006-collections"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0006-collections.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0006-collections.md"
 ---
 
-> Source snapshot: [docs/adr/0006-collections.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0006-collections.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0006-collections.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0006-collections.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: Accepted. User approved the full design and implementation plan on 2026-10-30.
 
 Direction update, 2026-11-08: the user approved proceeding with
-[custom catalog items and list-only collections](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/specs/custom-catalog-and-list-collections.md).
+[custom catalog items and list-only collections](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/specs/custom-catalog-and-list-collections.md).
 That decision replaces the field/custom-entry direction below with catalog item references.
 The list-only replacement is implemented and committed on local main as `91a5cce`; see
 [ADR 0016](../0016-custom-catalog-and-list-collections/). The text below preserves
@@ -48,5 +48,5 @@ personal-write limits. This preserves shared rate budgets rather than introducin
 a separate collection allowance. No collection deletion endpoint or public launch.
 
 For current contracts and operation, use [ADR 0016](../0016-custom-catalog-and-list-collections/)
-and the [operator guide](../../operations/catalog-and-artwork/). The superseded dynamic-field
+and the [operator guide](../../reference/catalog-and-artwork/). The superseded dynamic-field
 design is retained in Git history.

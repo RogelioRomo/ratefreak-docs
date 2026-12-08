@@ -2,10 +2,10 @@
 title: "ADR 0007: MusicBrainz album identity and provider selection"
 description: "Recorded RateFreak architecture decision: 0007-musicbrainz-albums"
 slug: "architecture/0007-musicbrainz-albums"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0007-musicbrainz-albums.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0007-musicbrainz-albums.md"
 ---
 
-> Source snapshot: [docs/adr/0007-musicbrainz-albums.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0007-musicbrainz-albums.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0007-musicbrainz-albums.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0007-musicbrainz-albums.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: Accepted, 2026-10-30. User approved album-first Phase 6 scope and the written
 MusicBrainz design, then delegated implementation planning/execution.

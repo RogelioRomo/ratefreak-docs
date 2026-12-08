@@ -2,10 +2,10 @@
 title: "ADR 0016: Custom catalog items and list-only collections"
 description: "Recorded RateFreak architecture decision: 0016-custom-catalog-and-list-collections"
 slug: "architecture/0016-custom-catalog-and-list-collections"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0016-custom-catalog-and-list-collections.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0016-custom-catalog-and-list-collections.md"
 ---
 
-> Source snapshot: [docs/adr/0016-custom-catalog-and-list-collections.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0016-custom-catalog-and-list-collections.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0016-custom-catalog-and-list-collections.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0016-custom-catalog-and-list-collections.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: Accepted by the user on 2026-11-08; implemented locally, deployment gated.
 Supersedes the field/custom-entry direction of [ADR 0006](../0006-collections/).
@@ -38,6 +38,6 @@ exact-target, dry-run-first test-data reset is separate and requires an explicit
 acknowledgement. External consumer confirmation and operator-approved data handling
 remain deployment gates. Implementation tests did not reset existing databases;
 a subsequent user-authorized local test-data cutover completed on 2026-11-08.
-See [current status](../../releases/project-status/) for integration and deployment state.
-See the [operations runbook](../../operations/catalog-and-artwork/) and approved
-[design](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/specs/custom-catalog-and-list-collections.md).
+See [current status](../../reference/project-status/) for integration and deployment state.
+See the [operations runbook](../../reference/catalog-and-artwork/) and approved
+[design](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/specs/custom-catalog-and-list-collections.md).

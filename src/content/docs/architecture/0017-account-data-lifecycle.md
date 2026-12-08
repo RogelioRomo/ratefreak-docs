@@ -2,10 +2,10 @@
 title: "ADR 0017: Account export, deletion and bounded retention"
 description: "Recorded RateFreak architecture decision: 0017-account-data-lifecycle"
 slug: "architecture/0017-account-data-lifecycle"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0017-account-data-lifecycle.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0017-account-data-lifecycle.md"
 ---
 
-> Source snapshot: [docs/adr/0017-account-data-lifecycle.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0017-account-data-lifecycle.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0017-account-data-lifecycle.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0017-account-data-lifecycle.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: approved, 2026-11-09. Extends [ADR 0014](../0014-account-recovery/) and
 [ADR 0016](../0016-custom-catalog-and-list-collections/).
@@ -57,5 +57,5 @@ material. Ordinary background session checks remain silent.
 
 These are product/operating policies, not a legal compliance determination.
 Deployment, backup expiration, independent journal durability and restore acceptance
-remain explicit release gates. See the [design](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/specs/account-data-lifecycle.md)
-and [operator runbook](../../operations/account-data/).
+remain explicit release gates. See the [design](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/specs/account-data-lifecycle.md)
+and [operator runbook](../../reference/account-data/).

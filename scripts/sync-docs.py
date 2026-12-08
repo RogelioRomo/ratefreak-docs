@@ -102,6 +102,9 @@ def main():
                 r'(^\[[^\]\n]+\]:\s*)(\S+)',
                 lambda m: m[1] + rewrite(m[2], page['source']), chunks[index], flags=re.M)
         body = ''.join(chunks)
+        # Site-owned compatibility notes survive refresh without editing upstream prose.
+        if page.get('siteNote'):
+            body += '\n\n' + page['siteNote'] + '\n'
         if missing:
             names = ', '.join(f'`{name}`' for name in sorted(missing))
             body += ('\n\n> Source reference note: ' + names + ' is not present at this '

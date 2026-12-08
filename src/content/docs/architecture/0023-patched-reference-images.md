@@ -2,10 +2,10 @@
 title: "ADR 0023: Deliver patched PostgreSQL and Caddy reference images"
 description: "Recorded RateFreak architecture decision: 0023-patched-reference-images"
 slug: "architecture/0023-patched-reference-images"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0023-patched-reference-images.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0023-patched-reference-images.md"
 ---
 
-> Source snapshot: [docs/adr/0023-patched-reference-images.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0023-patched-reference-images.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0023-patched-reference-images.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0023-patched-reference-images.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Date: 2026-11-27. Status: accepted by the owner; qualification and publication pending.
 

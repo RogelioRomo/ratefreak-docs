@@ -2,10 +2,10 @@
 title: "ADR 0019: Staff access and operator attribution"
 description: "Recorded RateFreak architecture decision: 0019-staff-access-and-operator-attribution"
 slug: "architecture/0019-staff-access-and-operator-attribution"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0019-staff-access-and-operator-attribution.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0019-staff-access-and-operator-attribution.md"
 ---
 
-> Source snapshot: [docs/adr/0019-staff-access-and-operator-attribution.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0019-staff-access-and-operator-attribution.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0019-staff-access-and-operator-attribution.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0019-staff-access-and-operator-attribution.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: accepted policy direction, 2026-11-09. The user selected named
 host/deployment records for operator attribution. Target-deployment procedures
@@ -104,5 +104,5 @@ maintenance/recovery uses named operator records and the existing runbooks.
 Named attribution adds no application identity field or migration. Admin removal
 was subsequently implemented at the user's request with the boundaries above.
 
-See [staff operations](../../operations/staff-access/) and the
-[release gates](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/frontend-release-verification.md#outstanding-release-gates).
+See [staff operations](../../reference/staff-access/) and the
+[release gates](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/frontend-release-verification.md#outstanding-release-gates).

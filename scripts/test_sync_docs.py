@@ -62,6 +62,20 @@ class ImportTests(unittest.TestCase):
             self.run_sync()
         self.assertEqual(list(self.docs.rglob('*.md')), [])
 
+    def test_site_note_preserves_retired_section_destination_after_refresh(self):
+        manifest_path = self.root / 'docs-sources.json'
+        manifest = json.loads(manifest_path.read_text())
+        note = ('## Downloaded release bundles\n\n'
+                '> Documentation site note: Use [online downloads](#online-release-downloads).')
+        manifest['pages'][0]['siteNote'] = note
+        manifest_path.write_text(json.dumps(manifest))
+        self.run_sync()
+        self.run_sync()
+        text = (self.docs / 'development/guide.md').read_text()
+        self.assertEqual(text.count(note), 1)
+        self.assertIn('Source snapshot:', text)
+        self.assertIn('[Mutable]', text)
+
     def test_authored_architecture_index_cannot_be_overwritten(self):
         index = self.docs / 'architecture/index.md'
         index.parent.mkdir()

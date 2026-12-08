@@ -1,47 +1,35 @@
 ---
-title: Configuration and providers
-description: Find the runtime settings, optional providers and authentication setup for your installation.
+title: "Configuration"
+description: "Enable optional providers and external sign-in."
 ---
 
-## Configure the instance first
+Local accounts and custom catalog entries work without provider credentials.
 
-The [self-hosting guide](../self-hosting/guide/#install) describes origin,
-private storage and generated secrets. Use its operator workflow for release
-installations. For local SDK development, see the
-[API configuration](../development/api-and-setup/#3-configure-the-api) and
-[web proxy configuration](../development/web/#local-accounts-setup).
+## Metadata providers
 
-Keep provider and proxy secrets on the server. Do not place them in public web
-environment variables, source control, screenshots or issue reports.
-
-## Optional metadata providers
-
-| Provider | Catalog content |
+| Provider | Content |
 | --- | --- |
-| TMDB | Movies and television |
+| TMDB | Movies and TV |
 | IGDB | Games |
 | MusicBrainz | Albums and songs |
-| Open Library | Books, using work identity rather than individual editions |
+| Open Library | Books |
 
-Providers default off. The [provider configuration guide](../self-hosting/guide/#provider-configuration-and-image-cache)
-contains exact settings, required registration/contact information and cache
-behavior. Enable only the providers your instance is ready to operate.
+1. Review [provider requirements](provider-responsibilities/).
+2. Put server-only settings in the instance's protected `compose.override.yaml`.
+3. Follow the [provider configuration procedure](../reference/self-hosting/#provider-configuration-and-image-cache).
 
-Review [provider responsibilities](provider-responsibilities/) before activation.
-Successful API requests do not establish permission to retain, cache or
-redistribute metadata or artwork. RateFreak's chosen lifecycle intervals and
-research limits remain explicit in the source guidance.
+Preserve existing secrets and file permissions. Configuration changes require
+explicit stopped-writer acceptance before restart.
 
-## External sign-in
+## Google and GitHub sign-in
 
-Google and GitHub sign-in are optional additions to local password accounts.
-See [external sign-in](../development/api-and-setup/#optional-github-and-google-sign-in)
-and [browser configuration](../development/web/#google-and-github-browser-sign-in).
-Use the callback URLs and server configuration for your installation's origin.
+Both are optional. Configure your own credentials and callback URLs for the exact
+HTTPS origin. Follow [instance configuration](../reference/self-hosting/#existing-reverse-proxy-and-other-infrastructure)
+and [sign-in settings](../reference/web/#google-and-github-browser-sign-in).
 
-## Maintenance settings
+## Other settings
 
-- [Secret rotation](../self-hosting/guide/#secret-rotation)
-- [Account deletion and retention](../operations/account-data/)
-- [Backup and isolated restore](../self-hosting/guide/#backup-and-isolated-restore)
-- [Artwork storage](../operations/catalog-and-artwork/#artwork-storage)
+- [Use an existing reverse proxy](../reference/self-hosting/#existing-reverse-proxy-and-other-infrastructure)
+- [Rotate secrets](../reference/self-hosting/#secret-rotation)
+- [Enable account deletion](../operations/account-data/#enable-account-deletion)
+- [Maintain backups](../self-hosting/maintenance/#back-up)

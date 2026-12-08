@@ -2,10 +2,10 @@
 title: "ADR 0012: public profiles and owner profile editing"
 description: "Recorded RateFreak architecture decision: 0012-public-profiles"
 slug: "architecture/0012-public-profiles"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0012-public-profiles.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0012-public-profiles.md"
 ---
 
-> Source snapshot: [docs/adr/0012-public-profiles.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0012-public-profiles.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0012-public-profiles.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0012-public-profiles.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: Accepted design and implemented, 2026-10-30. User chose fixed handles with
 editable display name and bio, then approved the written design.

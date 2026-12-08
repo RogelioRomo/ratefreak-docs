@@ -2,10 +2,10 @@
 title: "ADR 0005: Personal library, ratings and reviews"
 description: "Recorded RateFreak architecture decision: 0005-personal-media"
 slug: "architecture/0005-personal-media"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0005-personal-media.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0005-personal-media.md"
 ---
 
-> Source snapshot: [docs/adr/0005-personal-media.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0005-personal-media.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0005-personal-media.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0005-personal-media.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: Accepted for Phase 4. Date: 2026-10-29.
 

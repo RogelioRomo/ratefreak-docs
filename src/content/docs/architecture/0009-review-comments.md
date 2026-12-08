@@ -2,10 +2,10 @@
 title: "ADR 0009: public review comments"
 description: "Recorded RateFreak architecture decision: 0009-review-comments"
 slug: "architecture/0009-review-comments"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0009-review-comments.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0009-review-comments.md"
 ---
 
-> Source snapshot: [docs/adr/0009-review-comments.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0009-review-comments.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0009-review-comments.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0009-review-comments.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: Accepted implementation defaults, 2026-10-30. User requested continuing
 API implementation after merging IGDB. Reviews-only was the stated default while

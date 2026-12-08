@@ -2,10 +2,10 @@
 title: "ADR 0022: MusicBrainz songs, covers and personal recent ratings"
 description: "Recorded RateFreak architecture decision: 0022-musicbrainz-songs-and-artwork"
 slug: "architecture/0022-musicbrainz-songs-and-artwork"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0022-musicbrainz-songs-and-artwork.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0022-musicbrainz-songs-and-artwork.md"
 ---
 
-> Source snapshot: [docs/adr/0022-musicbrainz-songs-and-artwork.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0022-musicbrainz-songs-and-artwork.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0022-musicbrainz-songs-and-artwork.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0022-musicbrainz-songs-and-artwork.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Accepted 2026-11-27 by the owner. Supersedes ADR 0007's deferral of artwork and
 track/song support, preserving its album identity and transport restrictions.
@@ -40,6 +40,6 @@ invalidation preserve privacy and freshness. Edits move items forward.
 Songs seed/constraint migration refuses conflicting categories on upgrade and any
 dependent content, aliases or seed edits on downgrade. No automatic data removal.
 
-See the [current feature and qualification status](../../releases/project-status/) and the
+See the [current feature and qualification status](../../reference/project-status/) and the
 [MusicBrainz provider decision](../0007-musicbrainz-albums/). The original discovery
 plan predates the associated-release artwork decision above and is retained in Git history.

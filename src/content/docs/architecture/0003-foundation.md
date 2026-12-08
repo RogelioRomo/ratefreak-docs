@@ -2,10 +2,10 @@
 title: "ADR 0003: Minimal layered foundation"
 description: "Recorded RateFreak architecture decision: 0003-foundation"
 slug: "architecture/0003-foundation"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0003-foundation.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0003-foundation.md"
 ---
 
-> Source snapshot: [docs/adr/0003-foundation.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0003-foundation.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0003-foundation.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0003-foundation.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: Implementation decision, 2026-10-28.
 

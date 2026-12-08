@@ -2,10 +2,10 @@
 title: "ADR 0015: One-time installation setup"
 description: "Recorded RateFreak architecture decision: 0015-installation-setup"
 slug: "architecture/0015-installation-setup"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0015-installation-setup.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0015-installation-setup.md"
 ---
 
-> Source snapshot: [docs/adr/0015-installation-setup.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0015-installation-setup.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0015-installation-setup.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0015-installation-setup.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Status: user approved secret-protected browser setup, 2026-11-06. Extends ADR 0011:
 ordinary registration still never grants privileges; the initial installation setup

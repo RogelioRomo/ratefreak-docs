@@ -2,10 +2,10 @@
 title: "ADR 0013: Browser proxy attribution and account sessions"
 description: "Recorded RateFreak architecture decision: 0013-browser-proxy-attribution"
 slug: "architecture/0013-browser-proxy-attribution"
-editUrl: "https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0013-browser-proxy-attribution.md"
+editUrl: "https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0013-browser-proxy-attribution.md"
 ---
 
-> Source snapshot: [docs/adr/0013-browser-proxy-attribution.md](https://github.com/RogelioRomo/ratefreak/blob/36cf05a467981485d14736a764ac38379baf695c/docs/adr/0013-browser-proxy-attribution.md) · `36cf05a46798` · imported 2026-11-30. Commands run from the **application checkout**, unless stated otherwise.
+> Source snapshot: [docs/adr/0013-browser-proxy-attribution.md](https://github.com/RogelioRomo/ratefreak/blob/376ecca935dc09196ed1690d8c405ee5a662048a/docs/adr/0013-browser-proxy-attribution.md) · `376ecca935dc` · imported 2026-12-08. Commands run from the **application checkout**, unless stated otherwise.
 
 Date: 2026-10-30. Implementation decision for the approved frontend Phase 2.
 
